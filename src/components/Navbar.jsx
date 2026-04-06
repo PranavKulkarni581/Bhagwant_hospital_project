@@ -25,13 +25,13 @@ export default function Navbar() {
   return (
     <nav className="fixed w-full top-0 z-50 glass">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16 md:h-20">
+        <div className="flex justify-between items-center h-14 md:h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-lg md:text-2xl font-bold gradient-text">
-              BHAGWANT
+            <h1 className="text-base md:text-xl font-bold gradient-text">
+              Nimkar
             </h1>
-            <p className="text-xs text-teal-700 font-medium">Hospital</p>
+            <p className="text-[10px] text-teal-700 font-medium">Hospital</p>
           </div>
 
           {/* Desktop Menu */}
@@ -40,14 +40,14 @@ export default function Navbar() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-sm font-medium text-gray-700 hover:text-teal-700 transition-colors duration-300"
+                className="text-xs font-medium text-gray-700 hover:text-teal-700 transition-colors duration-300"
               >
                 {item.label}
               </button>
             ))}
-            <button className="flex items-center gap-2 px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition-colors">
-              <FiPhone size={18} />
-              <span>Call Now</span>
+            <button className="flex items-center gap-1.5 px-3 py-1.5 bg-teal-700 text-white text-sm rounded-lg hover:bg-teal-800 transition-colors">
+              <FiPhone size={16} />
+              <span>Call</span>
             </button>
           </div>
 
@@ -62,19 +62,19 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden bg-white/80 backdrop-blur-lg rounded-b-xl border-b border-teal-100">
-            <div className="px-4 py-4 space-y-4">
+          <div className="md:hidden bg-white/80 backdrop-blur-lg rounded-b-lg border-b border-teal-100">
+            <div className="px-4 py-3 space-y-2">
               {menuItems.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-teal-50 rounded-lg transition-colors"
+                  className="block w-full text-left px-3 py-1.5 text-sm text-gray-700 hover:bg-teal-50 rounded-lg transition-colors"
                 >
                   {item.label}
                 </button>
               ))}
-              <button className="w-full flex items-center justify-center gap-2 px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition-colors">
-                <FiPhone size={18} />
+              <button className="w-full flex items-center justify-center gap-1.5 px-3 py-1.5 bg-teal-700 text-white text-sm rounded-lg hover:bg-teal-800 transition-colors">
+                <FiPhone size={16} />
                 <span>Call Now</span>
               </button>
             </div>

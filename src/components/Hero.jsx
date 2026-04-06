@@ -3,7 +3,7 @@ import { MdLocalHospital, MdVerified } from 'react-icons/md'
 
 export default function Hero() {
   return (
-    <section id="home" className="pt-24 pb-12 md:pt-32 md:pb-20 min-h-screen flex items-center justify-center relative overflow-hidden gradient-teal-light">
+    <section id="home" className="pt-16 pb-8 md:pt-20 md:pb-16 min-h-[90vh] flex items-center justify-center relative overflow-hidden gradient-teal-light">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 right-10 w-72 h-72 bg-teal-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float"></div>
@@ -13,26 +13,26 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           {/* Left side - Text content */}
-          <div className="space-y-6 md:space-y-8 animate-slideInLeft">
+            <div className="space-y-4 md:space-y-5 animate-slideInLeft">
             <div>
-              <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-4">
-                Advanced Brain, Spine & Orthopaedic Care in <span className="gradient-text">Barshi</span>
+              <h1 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-3">
+                Your Trusted Hospital for Stomach & General Health Care in <span className="gradient-text">Barshi</span>
               </h1>
-              <p className="text-lg md:text-xl text-gray-700 font-light">
-                Expert treatment with 24×7 emergency support
+              <p className="text-base md:text-lg text-gray-700 font-light">
+                Advanced endoscopy, accurate diagnosis, and compassionate treatment — all under one roof
               </p>
             </div>
 
             {/* Floating cards */}
-            <div className="grid grid-cols-2 gap-4">
-              <div className="glass-light rounded-2xl p-4 animate-fadeInUp hover-lift">
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 bg-teal-100 rounded-lg">
-                    <MdLocalHospital size={24} className="text-teal-700" />
+            <div className="grid grid-cols-2 gap-3">
+              <div className="glass-light rounded-xl p-3 animate-fadeInUp hover-lift">
+                <div className="flex items-center gap-2 mb-1">
+                  <div className="p-1.5 bg-teal-100 rounded-lg">
+                    <MdLocalHospital size={20} className="text-teal-700" />
                   </div>
                 </div>
-                <p className="text-sm font-semibold text-gray-900">24×7 Emergency</p>
-                <p className="text-xs text-gray-600">Always Available</p>
+                <p className="text-xs font-semibold text-gray-900">24×7 Medical Care</p>
+                <p className="text-[11px] text-gray-600">Emergency Support</p>
               </div>
 
               <div className="glass-light rounded-2xl p-4 animate-fadeInUp hover-lift" style={{animationDelay: '0.1s'}}>
@@ -41,8 +41,8 @@ export default function Hero() {
                     <MdVerified size={24} className="text-teal-700" />
                   </div>
                 </div>
-                <p className="text-sm font-semibold text-gray-900">Expert Surgeons</p>
-                <p className="text-xs text-gray-600">Highly Qualified</p>
+                <p className="text-sm font-semibold text-gray-900">Endoscopy Specialist</p>
+                <p className="text-xs text-gray-600">Advanced Technology</p>
               </div>
 
               <div className="glass-light rounded-2xl p-4 animate-fadeInUp hover-lift" style={{animationDelay: '0.2s'}}>
@@ -51,8 +51,8 @@ export default function Hero() {
                     <MdVerified size={24} className="text-teal-700" />
                   </div>
                 </div>
-                <p className="text-sm font-semibold text-gray-900">Trusted Care</p>
-                <p className="text-xs text-gray-600">Patient Centered</p>
+                <p className="text-sm font-semibold text-gray-900">Expert Doctors</p>
+                <p className="text-xs text-gray-600">Highly Qualified</p>
               </div>
 
               <div className="glass-light rounded-2xl p-4 animate-fadeInUp hover-lift" style={{animationDelay: '0.3s'}}>
@@ -61,8 +61,8 @@ export default function Hero() {
                     <MdLocalHospital size={24} className="text-teal-700" />
                   </div>
                 </div>
-                <p className="text-sm font-semibold text-gray-900">Modern Equipment</p>
-                <p className="text-xs text-gray-600">Latest Technology</p>
+                <p className="text-sm font-semibold text-gray-900">Diagnostic Tests</p>
+                <p className="text-xs text-gray-600">All Services</p>
               </div>
             </div>
 
@@ -80,13 +80,13 @@ export default function Hero() {
           </div>
 
           {/* Right side - Doctor image placeholder */}
-          <div className="relative h-96 md:h-full min-h-96 animate-slideInRight">
-            <div className="absolute inset-0 glass rounded-3xl p-4 overflow-hidden shadow-glow">
+          <div className="relative h-72 md:h-96 min-h-72 animate-slideInRight">
+            <div className="absolute inset-0 glass rounded-2xl p-3 overflow-hidden shadow-glow">
               <div className="w-full h-full bg-gradient-to-br from-teal-200 via-teal-100 to-teal-50 rounded-2xl flex items-center justify-center">
                 <div className="text-center">
-                  <div className="text-6xl md:text-8xl mb-4">👨‍⚕️</div>
-                  <p className="text-teal-700 font-semibold">Neurosurgeon</p>
-                  <p className="text-sm text-gray-600 mt-2">Professional Medical Image</p>
+                  <div className="text-6xl md:text-8xl mb-4">🏥</div>
+                  <p className="text-teal-700 font-semibold">Modern Hospital</p>
+                  <p className="text-sm text-gray-600 mt-2">Gastroenterology Center</p>
                 </div>
               </div>
             </div>

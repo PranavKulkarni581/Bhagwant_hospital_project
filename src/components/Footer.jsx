@@ -9,12 +9,12 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-bold mb-2">BHAGWANT</h3>
+            <h3 className="text-2xl font-bold mb-2">DR. NIMKAR</h3>
             <p className="text-gray-400 text-sm">
-              Dr Padwal Shri Bhagwant Superspeciality Hospital
+              Hospital & Endoscopy Center
             </p>
             <p className="text-gray-500 text-xs mt-2">
-              Excellence in Medical Care
+              Caring for Your Health with Advanced, Safe & Trusted Treatment
             </p>
           </div>
 
@@ -33,10 +33,10 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-lg mb-4">Services</h4>
             <ul className="space-y-2 text-gray-400 text-sm">
-              <li><a href="#services" className="hover:text-teal-400 transition-colors">Brain Surgery</a></li>
-              <li><a href="#services" className="hover:text-teal-400 transition-colors">Spine Surgery</a></li>
-              <li><a href="#services" className="hover:text-teal-400 transition-colors">Orthopaedics</a></li>
-              <li><a href="#services" className="hover:text-teal-400 transition-colors">Emergency Care</a></li>
+              <li><a href="#services" className="hover:text-teal-400 transition-colors">Endoscopy</a></li>
+              <li><a href="#services" className="hover:text-teal-400 transition-colors">General Care</a></li>
+              <li><a href="#services" className="hover:text-teal-400 transition-colors">Diagnostics</a></li>
+              <li><a href="#services" className="hover:text-teal-400 transition-colors">Emergency</a></li>
             </ul>
           </div>
 
@@ -46,13 +46,13 @@ export default function Footer() {
             <div className="space-y-3">
               <p className="flex items-center gap-2 text-gray-400 text-sm">
                 <FiPhone size={16} />
-                <a href="tel:+919876543210" className="hover:text-teal-400 transition-colors">
-                  +91 98765 43210
+                <a href="tel:+917722027329" className="hover:text-teal-400 transition-colors">
+                  +91 7722027329
                 </a>
               </p>
               <p className="text-gray-400 text-sm">
-                <a href="mailto:info@bhagwanthospital.com" className="hover:text-teal-400 transition-colors">
-                  info@bhagwanthospital.com
+                <a href="mailto:shubhamnimkar7@gmail.com" className="hover:text-teal-400 transition-colors">
+                  shubhamnimkar7@gmail.com
                 </a>
               </p>
             </div>
@@ -78,10 +78,10 @@ export default function Footer() {
         {/* Copyright */}
         <div className="text-center pt-8 border-t border-gray-800">
           <p className="text-gray-500 text-sm">
-            © {currentYear} Dr Padwal Shri Bhagwant Superspeciality Hospital. All rights reserved.
+            © {currentYear} Dr. Nimkar Hospital & Endoscopy Center. All rights reserved.
           </p>
           <p className="text-gray-600 text-xs mt-2">
-            Barshi, Maharashtra | Emergency: +91 98765 43210
+            Barshi, Maharashtra | Emergency: +91 7722027329 | Committed to your health, comfort, and recovery.
           </p>
         </div>
       </div>
